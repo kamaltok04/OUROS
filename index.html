@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OUROS — Bringing Real Assets Into The Digital Economy</title>
+  <meta name="description"
+    content="OUROS is a Real World Asset (RWA) tokenization protocol designed to connect physical assets with blockchain technology through secure, transparent, and intelligent digital infrastructure.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Press+Start+2P&family=Silkscreen:wght@400;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=VT323&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS StyleSheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVIGATION BAR -->
+  <header class="navbar-container">
+    <nav class="navbar max-width">
+      <!-- Brand Logo -->
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <img src="ouros-logo.svg" width="32" height="32" alt="OUROS Logo" />
+        </div>
+        <span class="logo-text">OUROS</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="how-it-works.html" class="nav-link">How It Works</a></li>
+        <li><a href="token-utility.html" class="nav-link">Token Utility</a></li>
+        <li><a href="roadmap.html" class="nav-link">Roadmap</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <button class="btn btn-ghost" id="loginBtn">Log In</button>
+        <button class="btn btn-dark btn-pill" id="exploreNavBtn">Explore OUROS</button>
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT WRAPPER -->
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="protocol">
+      <div class="max-width">
+
+        <!-- Hero Header Pixel Headline -->
+        <div class="hero-title-container">
+          <h1 class="pixel-headline">
+            <span class="block-line">BRINGING REAL ASSETS</span>
+            <span class="block-line">INTO THE <span class="highlight-green">DIGITAL</span></span>
+            <span class="block-line"><span class="highlight-green">ECONOMY.</span></span>
+          </h1>
+        </div>
+
+        <!-- Interactive RWA Assets Diagram -->
+        <div class="rwa-diagram-wrapper" id="hero-diagram">
+          <div class="rwa-diagram-grid">
+
+            <!-- Left Connecting Nodes -->
+            <div class="nodes-column nodes-left">
+              <div class="asset-node" data-asset="real-estate">
+                <span class="node-outer-dot"></span>
+                <span class="node-pill">Real Estate</span>
+                <div class="connector-line left-line"></div>
+              </div>
+
+              <div class="asset-node" data-asset="commodities">
+                <span class="node-outer-dot"></span>
+                <span class="node-pill">Commodities</span>
+                <div class="connector-line left-line"></div>
+              </div>
+
+              <div class="asset-node" data-asset="infrastructure">
+                <span class="node-outer-dot"></span>
+                <span class="node-pill">Infrastructure</span>
+                <div class="connector-line left-line"></div>
+              </div>
+            </div>
+
+            <!-- Center Core Hub -->
+            <div class="diagram-center-hub">
+              <div class="hub-card" id="mainCoreHub">
+                <div class="hub-inner-box">
+                  <img src="ouros-logo.svg" width="48" height="48" alt="OUROS Core Hub Logo" />
+                </div>
+              </div>
+
+              <!-- SVG Connecting Paths from central box to node pills -->
+              <svg class="hub-svg-lines" viewBox="0 0 500 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 120 40 Q 180 40, 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+                <path d="M 80 120 L 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+                <path d="M 120 200 Q 180 200, 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+
+                <path d="M 380 40 Q 320 40, 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+                <path d="M 420 120 L 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+                <path d="M 380 200 Q 320 200, 250 120" stroke="#CFCFC8" stroke-width="1.2" />
+              </svg>
+            </div>
+
+            <!-- Right Connecting Nodes -->
+            <div class="nodes-column nodes-right">
+              <div class="asset-node" data-asset="art">
+                <div class="connector-line right-line"></div>
+                <span class="node-pill">Art & Collectibles</span>
+                <span class="node-outer-dot"></span>
+              </div>
+
+              <div class="asset-node" data-asset="equipment">
+                <div class="connector-line right-line"></div>
+                <span class="node-pill">Equipment</span>
+                <span class="node-outer-dot"></span>
+              </div>
+
+              <div class="asset-node" data-asset="invoices">
+                <div class="connector-line right-line"></div>
+                <span class="node-pill">Invoices</span>
+                <span class="node-outer-dot"></span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Protocol Subtitle & Action CTAs -->
+        <div class="hero-content">
+          <p class="hero-description">
+            OUROS is a Real World Asset (RWA) tokenization protocol designed to connect physical assets with blockchain
+            technology through secure, transparent, and intelligent digital infrastructure.
+          </p>
+
+          <div class="hero-actions">
+            <button class="btn btn-dark btn-pill btn-hero" id="exploreMainBtn">
+              Explore OUROS <span class="arrow">↗</span>
+            </button>
+            <button class="btn btn-outline btn-pill btn-hero" id="whitepaperBtn">
+              Whitepaper
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Key Pillars Row with Vertical Dividers -->
+          <div class="pillars-row-container">
+            <div class="pillars-row">
+              <div class="pillar-item">
+                <svg class="pillar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                <span>Secure</span>
+              </div>
+              <div class="pillar-vdivider"></div>
+              <div class="pillar-item">
+                <svg class="pillar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+                <span>Transparent</span>
+              </div>
+              <div class="pillar-vdivider"></div>
+              <div class="pillar-item">
+                <svg class="pillar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+                <span>Intelligent</span>
+              </div>
+              <div class="pillar-vdivider"></div>
+              <div class="pillar-item">
+                <svg class="pillar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+                <span>Scalable</span>
+              </div>
+              <div class="pillar-vdivider"></div>
+              <div class="pillar-item">
+                <svg class="pillar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+                <span>Global</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE CONCEPT BANNER SECTION -->
+    <section class="concept-section">
+      <div class="max-width">
+        <div class="concept-card">
+          <div class="concept-header">
+            <span class="tag-dot"></span> CORE CONCEPT
+          </div>
+          <h2 class="concept-title">Technology-First RWA Tokenization Protocol</h2>
+          <p class="concept-text">
+            OUROS is a technology-first Real World Asset (RWA) tokenization protocol that transforms physical assets
+            into secure, programmable digital assets. By combining blockchain transparency, smart contract automation,
+            and scalable digital infrastructure, OUROS creates a trusted bridge between traditional ownership and the
+            decentralized economy, enabling real-world value to become globally accessible, liquid, and interoperable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION SECTION -->
+    <section class="introduction-section" id="introduction">
+      <div class="max-width">
+
+        <div class="section-tag">
+          <span class="tag-dot"></span> INTRODUCTION
+        </div>
+
+        <div class="intro-grid">
+
+          <!-- Left Column Text Content -->
+          <div class="intro-content">
+            <h2 class="section-title">
+              Connecting Real Assets <br>
+              with <span class="highlight-green-title">Blockchain Technology</span>
+            </h2>
+
+            <div class="intro-text">
+              <p>
+                By transforming tangible assets into programmable digital tokens, OUROS enables efficient ownership
+                management, seamless asset transfer, and global accessibility.
+              </p>
+              <p>
+                Built on Robinhood Network, OUROS introduces a scalable ecosystem where tokenized assets become
+                interoperable across decentralized applications, creating a new generation of digital ownership powered
+                by blockchain innovation.
+              </p>
+              <p>
+                OUROS aims to simplify the transition from traditional assets to decentralized finance by providing a
+                standardized technology layer for tokenization, verification, settlement, and asset lifecycle
+                management.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column Orbital Diagram -->
+          <div class="intro-diagram-wrapper">
+            <div class="orbital-diagram-container">
+
+              <!-- Orbital Rings -->
+              <div class="orbit-ring outer-ring"></div>
+              <div class="orbit-ring middle-ring"></div>
+              <div class="orbit-ring inner-ring">
+                <!-- 4 Orbiting Green Dots -->
+                <span class="inner-dot dot-1"></span>
+                <span class="inner-dot dot-2"></span>
+                <span class="inner-dot dot-3"></span>
+                <span class="inner-dot dot-4"></span>
+              </div>
+
+              <!-- Center Logo -->
+              <div class="orbit-center">
+                <img src="ouros-logo.svg" width="44" height="44" alt="OUROS Orbit Center Logo" />
+              </div>
+
+              <!-- Orbital Nodes -->
+              <div class="orbit-node node-top" data-stage="tokenization">
+                <span class="node-chip">Tokenization</span>
+              </div>
+
+              <div class="orbit-node node-right" data-stage="verification">
+                <span class="node-chip">Verification</span>
+              </div>
+
+              <div class="orbit-node node-bottom" data-stage="settlement">
+                <span class="node-chip">Settlement</span>
+              </div>
+
+              <div class="orbit-node node-left" data-stage="ownership">
+                <span class="node-chip">Ownership</span>
+              </div>
+
+              <div class="orbit-node node-bottom-left" data-stage="lifecycle">
+                <span class="node-chip">Lifecycle Management</span>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- VISION SECTION -->
+    <section class="vision-section" id="vision">
+      <div class="max-width">
+
+        <div class="section-tag">
+          <span class="tag-dot"></span> VISION
+        </div>
+
+        <div class="vision-grid">
+
+          <!-- Left Column Pixel Vision Statement -->
+          <div class="vision-content">
+            <h2 class="vision-pixel-title">
+              TO BUILD THE NEXT-GENERATION<br>
+              INFRASTRUCTURE THAT TRANSFORMS<br>
+              REAL-WORLD VALUE INTO<br>
+              <span class="highlight-green">BORDERLESS DIGITAL ASSETS.</span>
+            </h2>
+
+            <div class="vision-dash"></div>
+
+            <p class="vision-subtitle">
+              Through secure and intelligent blockchain technology.
+            </p>
+          </div>
+
+          <!-- Right Column PNG World Map Graphic -->
+          <div class="vision-map-wrapper">
+            <img src="world-map.png" width="600" height="380" alt="OUROS World Asset Map PNG" class="vision-map-img" />
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="cta-section">
+      <div class="max-width">
+        <div class="cta-banner">
+          <div class="cta-content">
+            <div class="cta-text-side">
+              <h2 class="cta-pixel-heading">
+                READY TO TOKENIZE<br>
+                REAL VALUE?
+              </h2>
+              <p class="cta-subtitle">
+                Join the future of finance where real assets become borderless digital opportunities.
+              </p>
+            </div>
+            <div class="cta-btn-side">
+              <button class="btn btn-dark btn-pill btn-hero" id="ctaExploreBtn">
+                Explore OUROS <span class="arrow">↗</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="max-width">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <img src="ouros-logo.svg" width="28" height="28" alt="OUROS Footer Logo" />
+            </div>
+            <span class="logo-text">OUROS</span>
+          </a>
+          <p class="footer-desc">
+            Standardized Real World Asset (RWA) tokenization protocol connecting physical infrastructure with
+            decentralized finance.
+          </p>
+        </div>
+
+        <div class="footer-links-grid">
+          <div class="footer-col">
+            <h4>Pages</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="how-it-works.html">How It Works</a></li>
+              <li><a href="token-utility.html">Token Utility</a></li>
+              <li><a href="roadmap.html">Roadmap</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Ecosystem</h4>
+            <ul>
+              <li><a href="#" class="footer-modal-link" data-type="real-estate">Real Estate Pool</a></li>
+              <li><a href="#" class="footer-modal-link" data-type="commodities">Commodities Vault</a></li>
+              <li><a href="#" class="footer-modal-link" data-type="infrastructure">Infrastructure Bond</a></li>
+              <li><a href="#" class="footer-modal-link" data-type="art">Fine Art Treasury</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Resources</h4>
+            <ul>
+              <li><a href="#" id="footerWhitepaper">Whitepaper PDF</a></li>
+              <li><a href="#" id="footerDocs">Documentation</a></li>
+              <li><a href="#" id="footerGithub">GitHub Repos</a></li>
+              <li><a href="#" id="footerAudit">Security Audits</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 OUROS Protocol. All rights reserved. Built on Robinhood Network.</p>
+        <div class="footer-socials">
+          <a href="#" title="X / Twitter">Twitter</a>
+          <a href="#" title="Discord">Discord</a>
+          <a href="#" title="Telegram">Telegram</a>
+          <a href="#" title="Medium">Medium</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODALS -->
+
+  <!-- 1. Asset Detail Modal -->
+  <div class="modal-overlay" id="assetModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeAssetModal" aria-label="Close modal">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-icon-header" id="assetModalIconBox">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+          <polyline points="2 17 12 22 22 17"></polyline>
+          <polyline points="2 12 12 17 22 12"></polyline>
+        </svg>
+      </div>
+
+      <div class="modal-header-badge">
+        <span class="tag-dot"></span> <span id="assetCategoryTag">REAL WORLD ASSET</span>
+      </div>
+
+      <h2 id="assetModalTitle">Real Estate Tokenization</h2>
+      <p id="assetModalDesc" class="modal-text">
+        Fractionalized ownership of prime commercial and residential properties with automated smart contract rental
+        yield distributions.
+      </p>
+
+      <div class="asset-metrics-box">
+        <div class="am-item">
+          <span class="am-label">Avg. APY</span>
+          <span class="am-val" id="assetApy">8.4%</span>
+        </div>
+        <div class="am-item">
+          <span class="am-label">Settlement</span>
+          <span class="am-val" id="assetSettlement">Instant (T+0)</span>
+        </div>
+        <div class="am-item">
+          <span class="am-label">Verification</span>
+          <span class="am-val" id="assetVerification">Oracle + Audit</span>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="btn btn-dark btn-pill w-100" id="simulateAssetBtn">Simulate Tokenization</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. RWA Tokenization Calculator Modal -->
+  <div class="modal-overlay" id="calcModal">
+    <div class="modal-card modal-lg">
+      <button class="modal-close" id="closeCalcModal" aria-label="Close modal">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-icon-header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+          <line x1="8" y1="6" x2="16" y2="6"></line>
+          <line x1="16" y1="14" x2="16" y2="18"></line>
+          <path d="M16 10h.01"></path>
+          <path d="M12 10h.01"></path>
+          <path d="M8 10h.01"></path>
+          <path d="M12 14h.01"></path>
+          <path d="M8 14h.01"></path>
+          <path d="M12 18h.01"></path>
+          <path d="M8 18h.01"></path>
+        </svg>
+      </div>
+
+      <div class="modal-header-badge">
+        <span class="tag-dot"></span> RWA SIMULATOR
+      </div>
+
+      <h2>OUROS Tokenization Calculator</h2>
+      <p class="modal-text">Estimate asset verification speed, token fractionalization, and liquidity output.</p>
+
+      <form id="calcForm" class="calc-form">
+        <div class="form-group">
+          <label for="assetTypeSelect">Select Asset Category:</label>
+          <select id="assetTypeSelect" class="form-control">
+            <option value="real-estate">Real Estate Property ($1M+)</option>
+            <option value="commodities">Gold & Commodities Reserve ($500k+)</option>
+            <option value="infrastructure">Clean Energy Infrastructure ($5M+)</option>
+            <option value="art">Fine Art & Collectibles ($250k+)</option>
+            <option value="invoices">Corporate Supply Chain Invoices ($100k+)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="assetValueInput">Total Physical Asset Value (USD):</label>
+          <input type="number" id="assetValueInput" class="form-control" value="2500000" min="10000" step="10000">
+        </div>
+
+        <div class="calc-results-card">
+          <div class="cr-row">
+            <span>Estimated Token Count (OUROS-RWA):</span>
+            <strong id="resTokenCount">2,500,000 Tokens</strong>
+          </div>
+          <div class="cr-row">
+            <span>On-Chain Verification Accuracy:</span>
+            <strong class="highlight-green-text">99.8% Certified</strong>
+          </div>
+          <div class="cr-row">
+            <span>Expected Liquidity Speedup:</span>
+            <strong>3x Traditional OTC</strong>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-dark btn-pill w-100 mt-3" id="confirmSimulateBtn">Issue Test Token Smart
+          Contract</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. Whitepaper Reader Modal -->
+  <div class="modal-overlay" id="whitepaperModal">
+    <div class="modal-card modal-lg">
+      <button class="modal-close" id="closeWhitepaperModal" aria-label="Close modal">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-icon-header">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+          <polyline points="14 2 14 8 20 8"></polyline>
+          <line x1="16" y1="13" x2="8" y2="13"></line>
+          <line x1="16" y1="17" x2="8" y2="17"></line>
+          <polyline points="10 9 9 9 8 9"></polyline>
+        </svg>
+      </div>
+
+      <div class="modal-header-badge">
+        <span class="tag-dot"></span> OFFICIAL WHITEPAPER v1.0
+      </div>
+
+      <h2>OUROS Protocol Architecture Specification</h2>
+      <div class="whitepaper-content">
+        <h3>1. Abstract</h3>
+        <p>Traditional asset markets suffer from illiquidity, opaque valuation models, and high settlement friction.
+          OUROS introduces a standardized layer built on Robinhood Network to bridge real-world physical assets with
+          EVM-compatible liquidity pools.</p>
+
+        <h3>2. Verification & Proof of Reserve</h3>
+        <p>Using decentralized oracle networks combined with legal custodianship registries, OUROS ensures 90%+
+          verification accuracy prior to token minting on-chain.</p>
+
+        <h3>3. Instant Settlement Mechanics</h3>
+        <p>By replacing T+2/T+5 clearinghouse systems with automated smart contract escrow, cross-border digital
+          transfers complete in sub-second intervals with 3x operational efficiency.</p>
+      </div>
+      <div class="modal-actions mt-3">
+        <button class="btn btn-dark btn-pill w-100" id="downloadWpBtn">Download Full Whitepaper (PDF)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div id="toast" class="toast"></div>
+
+  <!-- JS Script -->
+  <script src="app.js"></script>
+</body>
+
+</html>
